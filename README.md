@@ -1,10 +1,12 @@
-# Adapte SE 3D
+<p align="center"><a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/img/logo.png" alt="Logo do Adapte SE 3D" width="110"></a></p>
 
-CAD 3D para projetos mecânicos: modelagem nos modos Ordenado e Adaptive, montagem, chapa metálica e detalhamento, em português.
+<h1 align="center">Adapte SE 3D</h1>
 
-### [Baixar grátis no site oficial](https://adaptese3d.com.br/baixar.php)
+<p align="center">CAD 3D para projetos mecânicos: modelagem nos modos Ordenado e Adaptive, montagem, chapa metálica e detalhamento, em português.</p>
 
-Windows 10 e 11, 64 bits. A conta é grátis e pede só e-mail e senha.
+<h3 align="center"><a href="https://adaptese3d.com.br/baixar.php">Baixar grátis no site oficial</a></h3>
+
+<p align="center">Windows 10 e 11, 64 bits. A conta é grátis e pede só e-mail e senha.</p>
 
 <a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=capa" alt="O programa Adapte SE 3D" width="100%"></a>
 
