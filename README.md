@@ -6,7 +6,7 @@ CAD 3D para projetos mecânicos: modelagem nos modos Ordenado e Adaptive, montag
 
 Windows 10 e 11, 64 bits. A conta é grátis e pede só e-mail e senha.
 
-![Modelagem no Adapte SE 3D](https://adaptese3d.com.br/img/tela-modelagem.jpg)
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=capa" alt="O programa Adapte SE 3D" width="100%"></a>
 
 ## O que ele faz
 
@@ -20,13 +20,16 @@ Windows 10 e 11, 64 bits. A conta é grátis e pede só e-mail e senha.
 
 ## Veja por dentro
 
-| Esboço | Chapa metálica |
-|---|---|
-| ![Esboço no Adapte SE 3D](https://adaptese3d.com.br/img/tela-esboco.jpg) | ![Chapa metálica no Adapte SE 3D](https://adaptese3d.com.br/img/tela-chapa.jpg) |
-| **Detalhamento** | **Menu Radial, na tecla Tab** |
-| ![Detalhamento no Adapte SE 3D](https://adaptese3d.com.br/img/tela-anotar.jpg) | ![Menu Radial no Adapte SE 3D](https://adaptese3d.com.br/img/tela-radial.jpg) |
-| **Peça, montagem ou desenho** | **Assistente IA (em teste)** |
-| ![Janela Novo no Adapte SE 3D](https://adaptese3d.com.br/img/tela-novo.jpg) | ![Assistente IA no Adapte SE 3D](https://adaptese3d.com.br/img/tela-ia.jpg) |
+<p align="center">
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=1" alt="" width="49%"></a>
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=2" alt="" width="49%"></a>
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=3" alt="" width="49%"></a>
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=4" alt="" width="49%"></a>
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=5" alt="" width="49%"></a>
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=6" alt="" width="49%"></a>
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=7" alt="" width="49%"></a>
+<a href="https://adaptese3d.com.br"><img src="https://adaptese3d.com.br/vitrine.php?foto=8" alt="" width="49%"></a>
+</p>
 
 ## Como instalar
 
